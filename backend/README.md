@@ -1,3 +1,3 @@
 # backend
 
-構成・API・起動方法は[ルートのREADME](../README.md)を参照してください。
+See the [root README](../README.md) for the stack, API and setup.

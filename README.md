@@ -1,27 +1,31 @@
 # Next.js × Laravel Todo App
 
-Next.js(TypeScript)のフロントエンドと、Laravel の REST API で作った Todo アプリです。
-1つのリポジトリに `frontend/` と `backend/` を置いています。
+**English** | [日本語](README.ja.md)
 
-| | 技術 |
+![Screenshot](docs/screenshot.png)
+
+A Todo app with a Next.js (TypeScript) frontend and a Laravel REST API.
+The frontend and backend live together in this repository under `frontend/` and `backend/`.
+
+| | Stack |
 |---|---|
-| frontend | Next.js 14(App Router)/ React 18 / TypeScript / axios |
+| frontend | Next.js 14 (App Router) / React 18 / TypeScript / axios |
 | backend | Laravel 11 / PHP 8.2 / SQLite |
 
-## API(backend)
+## API (backend)
 
-| メソッド | パス | 内容 |
+| Method | Path | Description |
 |---|---|---|
-| GET | `/api/tasks` | 一覧 |
-| GET | `/api/get_task/{id}` | 1件取得 |
-| POST | `/api/save_task` | 作成 |
-| POST | `/api/update_task/{id}` | 更新 |
-| DELETE | `/api/delete_task/{id}` | 削除 |
+| GET | `/api/tasks` | List tasks |
+| GET | `/api/get_task/{id}` | Get a task |
+| POST | `/api/save_task` | Create a task |
+| POST | `/api/update_task/{id}` | Update a task |
+| DELETE | `/api/delete_task/{id}` | Delete a task |
 
-## 起動方法
+## Getting started
 
 ```bash
-# backend(http://127.0.0.1:8000)
+# backend (http://127.0.0.1:8000)
 cd backend
 composer install
 cp .env.example .env
@@ -29,13 +33,13 @@ php artisan key:generate
 php artisan migrate
 php artisan serve
 
-# frontend(http://localhost:3000)
+# frontend (http://localhost:3000)
 cd frontend
 npm install
 npm run dev
 ```
 
-## 履歴について
+## History
 
-もとは `-Frontend` / `-Backend` の別リポジトリを submodule でまとめていました。
-`git subtree` で取り込んでいるため、分かれていた期間のコミット履歴もこのリポジトリに残っています。
+This project started as separate `-Frontend` / `-Backend` repositories tied together with git submodules.
+They were merged with `git subtree`, so the commit history from that period is preserved here.
